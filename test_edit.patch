@@ -1,0 +1,3 @@
+.interest-button.selected:hover {
+  color: #ff4458;
+}

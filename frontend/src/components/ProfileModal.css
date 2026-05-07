@@ -1,0 +1,364 @@
+/* Profile Modal Styles (imported from Profiles.css) */
+.profile-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.85);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  z-index: 10000;
+  padding: 120px 20px 30px 20px;
+  box-sizing: border-box;
+  overflow-y: auto;
+}
+
+.profile-modal {
+  background: #FFFAF0;
+  border-radius: 16px;
+  max-width: 380px;
+  width: 90%;
+  max-height: 85vh;
+  overflow-y: auto;
+  position: relative;
+  margin: 0;
+  animation: slideUp 0.3s ease;
+}
+
+@keyframes slideUp {
+  from { 
+    transform: translateY(50px);
+    opacity: 0;
+  }
+  to { 
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.modal-close {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: none;
+  border: none;
+  width: 36px;
+  height: 36px;
+  font-size: 1.5rem;
+  color: white;
+  cursor: pointer;
+  z-index: 10;
+  transition: opacity 0.2s;
+}
+
+.modal-close:hover {
+  opacity: 0.7;
+}
+
+.modal-image {
+  width: 100%;
+  height: 280px;
+  overflow: hidden;
+  border-radius: 16px 16px 0 0;
+  position: relative;
+}
+
+.modal-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.photo-nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0, 0, 0, 0.5);
+  color: white;
+  border: none;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  font-size: 24px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+  z-index: 10;
+}
+
+.photo-nav:hover {
+  background: rgba(0, 0, 0, 0.7);
+  transform: translateY(-50%) scale(1.1);
+}
+
+.photo-prev {
+  left: 10px;
+}
+
+.photo-next {
+  right: 10px;
+}
+
+.photo-indicators {
+  position: absolute;
+  bottom: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 8px;
+  z-index: 10;
+}
+
+.photo-indicator {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.5);
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.photo-indicator:hover {
+  background: rgba(255, 255, 255, 0.8);
+  transform: scale(1.2);
+}
+
+.photo-indicator.active {
+  background: white;
+  width: 24px;
+  border-radius: 4px;
+}
+
+.modal-content {
+  padding: 1.25rem;
+  color: #333;
+}
+
+.modal-content h2 {
+  margin: 0 0 0.85rem 0;
+  font-size: 1.5rem;
+}
+
+.modal-info {
+  margin-bottom: 1.5rem;
+}
+
+.modal-info p {
+  margin: 0.5rem 0;
+  font-size: 1rem;
+}
+
+.online-status {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 500;
+  margin-bottom: 0.75rem !important;
+}
+
+.status-indicator {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.status-indicator.online {
+  background-color: #4caf50;
+  box-shadow: 0 0 8px rgba(76, 175, 80, 0.6);
+  animation: pulse-online 2s ease-in-out infinite;
+}
+
+.status-indicator.offline {
+  background-color: #9e9e9e;
+}
+
+@keyframes pulse-online {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.6;
+  }
+}
+
+.modal-bio {
+  margin-bottom: 1.5rem;
+}
+
+.modal-bio h3 {
+  margin: 0 0 0.75rem 0;
+  font-size: 1.25rem;
+  color: #ff4458;
+}
+
+.modal-bio p {
+  line-height: 1.6;
+  color: #666;
+}
+
+.modal-interests {
+  margin-bottom: 1.5rem;
+}
+
+.modal-interests h3 {
+  margin: 0 0 0.75rem 0;
+  font-size: 1.25rem;
+  color: #ff4458;
+}
+
+.interests-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.interest-tag {
+  background: rgba(255, 68, 88, 0.2);
+  color: #ff8a80;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-size: 0.9rem;
+}
+
+.modal-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 32px;
+  align-items: stretch;
+}
+
+.modal-actions-secondary {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  margin-top: 10px;
+  align-items: stretch;
+}
+
+.modal-like-btn,
+.modal-fake-btn,
+.modal-block-btn {
+  width: 100%;
+  box-sizing: border-box;
+  height: 50px;
+  padding: 0;
+  border-radius: 12px;
+  font-size: 1rem;
+  line-height: 1.2;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  transition: background 0.2s, border-color 0.2s, color 0.2s, transform 0.2s;
+  vertical-align: middle;
+  cursor: pointer;
+}
+
+.modal-like-btn {
+  background: linear-gradient(135deg, #ff4458, #ff8a80);
+  border: none;
+  color: white;
+  height: 60px;
+  font-size: 1.1rem;
+}
+
+.modal-like-btn:hover {
+  transform: scale(1.02);
+}
+
+.modal-like-btn.liked {
+  background: linear-gradient(135deg, #a8e6cf, #81c784);
+}
+
+.modal-like-btn:disabled {
+  opacity: 0.8;
+  cursor: not-allowed;
+}
+
+.modal-block-btn {
+  background: white;
+  border: 1px solid #e0e0e0;
+  color: #666;
+  flex: 1;
+}
+
+.modal-block-btn:hover:not(:disabled) {
+  transform: scale(1.01);
+  background: #f8f8f8;
+  border-color: #d0d0d0;
+}
+
+.modal-block-btn.blocked {
+  background: #fff7e6;
+  border-color: #ffe0b2;
+  color: #8c6d1f;
+}
+
+.modal-block-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.modal-fake-btn {
+  background: #fff7e6;
+  border: 1px solid #ffe0b2;
+  color: #8c6d1f;
+  flex: 1;
+}
+
+.modal-fake-btn:hover:not(:disabled) {
+  transform: scale(1.01);
+  background: #ffeac2;
+  border-color: #ffd48a;
+}
+
+.modal-fake-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.toast-banner {
+  position: fixed;
+  top: 16px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 12px 16px;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+  z-index: 11000;
+  min-width: 260px;
+  text-align: center;
+  font-weight: 600;
+  border: 1px solid transparent;
+  animation: slideDown 0.3s ease;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -20px);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+}
+
+.toast-banner.success {
+  background: #e8f5e9;
+  border-color: #c8e6c9;
+  color: #256029;
+}
+
+.toast-banner.error {
+  background: #fff1f2;
+  border-color: #ffd7dc;
+  color: #b91c1c;
+}

@@ -1,0 +1,92 @@
+.password-wrapper {
+  position: relative;
+}
+.password-input {
+  width: 100%;
+  padding-right: 40px;
+  box-sizing: border-box;
+}
+.password-toggle {
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  border: none;
+  background: transparent;
+  padding: 4px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: inherit;
+}
+/* .password-toggle:focus {
+  outline: 2px solid #2684ff;
+  border-radius: 4px;
+} */
+/* .password-toggle svg {
+  display: block;
+} */
+
+/* 
+ .auth-container {
+  max-width: 420px;
+  margin: 48px auto;
+  padding: 28px 24px;
+  border-radius: 16px;
+  background: linear-gradient(
+    135deg,
+    rgba(255, 241, 242, 0.9),
+    rgba(240, 255, 250, 0.9)
+  );
+  box-shadow: 0 8px 30px rgba(20, 30, 60, 0.08);
+  backdrop-filter: blur(6px);
+}  */
+.auth-container h2 {
+  margin: 0 0 16px 0;
+  color: #2b2b2b;
+}
+.form-group {
+  margin-bottom: 16px;
+}
+label {
+  display: block;
+  margin-bottom: 8px;
+  color: #444;
+}
+input {
+  padding: 10px 12px;
+  border: 1px solid rgba(30, 30, 30, 0.08);
+  border-radius: 8px;
+  background: transparent;
+}
+.btn {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: none;
+  background: #d454b6;
+  color: #222;
+  font-weight: 600;
+  cursor: pointer;
+}
+.link {
+  margin-top: 12px;
+  text-align: center;
+  color: #555;
+}
+
+.error {
+  color: #d93025;
+  margin-bottom: 16px;
+  text-align: center;
+}
+
+/* Form-scoped error to override other .error rules */
+.auth-container .error {
+  color: #c53d4a;
+  text-align: left;
+  /* margin-top: 8px; */
+  margin-bottom: 0;
+  font-size: 0.95rem;
+}
